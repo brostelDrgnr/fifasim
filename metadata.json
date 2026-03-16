@@ -1,0 +1,5 @@
+{
+  "name": "EA FC RPG Companion",
+  "description": "Um Companion App para o modo carreira do EA FC que funciona como um Mestre de RPG, gerando consequências narrativas e regras de gestão de elenco.",
+  "requestFramePermissions": []
+}
